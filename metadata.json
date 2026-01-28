@@ -1,0 +1,5 @@
+{
+  "name": "SmartLink Manager",
+  "description": "An AI-powered URL organizer that automatically categorizes, tags, and summarizes your links using Google Gemini.",
+  "requestFramePermissions": []
+}
